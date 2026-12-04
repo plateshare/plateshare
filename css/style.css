@@ -407,6 +407,7 @@ tr:last-child td { border-bottom: none; }
 /* Background surrounding all the buttons */
 .tab-bar {
   width: fit-content;
+  length: 50px;
   max-width: calc(100% - 2rem);
   margin: 1rem auto 2rem;
   padding: 0.4rem;
